@@ -1,0 +1,1 @@
+# azure-funation-app-basic
